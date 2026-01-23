@@ -97,26 +97,6 @@ section h2{
   margin-bottom:8px;color:#cbd5f5;font-size:.95rem
 }
 
-/* DASHBOARD BUTTON */
-.dashboard-card{
-  display:flex;justify-content:center;align-items:center;
-  background:rgba(255,255,255,.03);
-  border:1px solid rgba(255,255,255,.08);
-  border-radius:16px;padding:40px
-}
-.btn-glow{
-  padding:14px 34px;border-radius:14px;
-  background:linear-gradient(45deg,#22c55e,#16a34a);
-  color:#fff;text-decoration:none;font-weight:800;
-  letter-spacing:1px;text-transform:uppercase;
-  box-shadow:0 0 20px rgba(34,197,94,.6);
-  transition:.3s
-}
-.btn-glow:hover{
-  transform:scale(1.07);
-  box-shadow:0 0 40px rgba(34,197,94,.9)
-}
-
 /* FOOTER */
 footer{
   text-align:center;padding:24px;
@@ -140,8 +120,6 @@ footer{
   <div class="brand">ASTROPLAYS</div>
   <div class="nav-links">
     <a href="#infos">Infos</a>
-    <a href="#dashboard">Dashboard</a>
-    <a href="#links">Links</a>
   </div>
 </div>
 
@@ -149,6 +127,7 @@ footer{
 <div class="hero">
   <h1>ASTROPLAYS</h1>
   <p>Play, Manage, Level Up – das ultimative Discord-Bot-System.</p>
+
   <div class="hero-buttons">
     <a href="#" class="btn login">Login (Demo)</a>
     <a href="https://discord.gg/9FwvXmRF3H" target="_blank" class="btn server">Discord</a>
@@ -197,29 +176,6 @@ footer{
       </div>
     </div>
 
-  </div>
-</section>
-
-<!-- DASHBOARD -->
-<section id="dashboard">
-  <h2>Dashboard</h2>
-  <div class="dashboard-card">
-    <a href="https://2026createt.github.io/Dashboard-AstroBot/" target="_blank" class="btn-glow">
-      Zum Dashboard
-    </a>
-  </div>
-</section>
-
-<!-- LINKS -->
-<section id="links">
-  <h2>Links</h2>
-  <div class="accordion-item">
-    <div class="accordion-content" style="display:block">
-      <ul>
-        <li><a href="https://discord.gg/9FwvXmRF3H" target="_blank" style="color:#22c55e">Join Discord</a></li>
-        <li><a href="#" style="color:#5865F2">Login (Demo)</a></li>
-      </ul>
-    </div>
   </div>
 </section>
 
